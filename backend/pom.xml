@@ -34,6 +34,15 @@
         <java.version>17</java.version>
     </properties>
     <dependencies>
+
+         <java.version>17</java.version>
+        <!-- Propriétés SonarQube -->
+        <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
+        <sonar.projectKey>4actuariat-khiariIslem</sonar.projectKey>
+        <sonar.projectName>4actuariat-khiariIslem</sonar.projectName>
+        <sonar.coverage.jacoco.xmlReportPaths>${project.build.directory}/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
+
+             
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
